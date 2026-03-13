@@ -211,7 +211,7 @@ function Contact() {
                   Otherwise, I'll follow-up, shortly.
                 </p>
                 <a
-                  href="https://calendly.com/dinardavis/30min"
+                  href="https://calendly.com/jordanbyrd/30min"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn contact-modal-btn"

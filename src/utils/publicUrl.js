@@ -1,11 +1,11 @@
 /**
  * Returns the public base path for asset URLs so one build works on:
  * - localhost (npm start)
- * - dinardavis.com (root)
- * - GitHub Pages (/dinardavis_operations)
+ * - jordanbyrd.com (root)
+ * - GitHub Pages (/jordanbyrd_operations)
  */
 export function getPublicUrl() {
   if (typeof window === 'undefined') return '';
-  if (window.location.pathname.startsWith('/dinardavis_operations')) return '/dinardavis_operations';
+  if (window.location.pathname.startsWith('/jordanbyrd_operations')) return '/jordanbyrd_operations';
   return '';
 }

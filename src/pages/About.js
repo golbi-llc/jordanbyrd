@@ -19,12 +19,9 @@ function About() {
           <h1 className="page-headline">About</h1>
           <div className="about-intro-wrapper">
             <div className="about-intro-text">
-              <h2 className="page-headline"><span style={{marginLeft: 0}}>Hi, I'm Dinar.</span></h2>
+              <h2 className="page-headline"><span style={{marginLeft: 0}}>Hi, I'm Jordan.</span></h2>
               <div className="intro-content">
-                <p>
-                  Since I don't have any hair to let down, I wear hats. Lots of hats. Which also makes me uniquely qualified for this work. (I kid! I kid!)</p>
-                  
-                <p>But really, I wanted to give you a chance to get to know me a little better. Not just what I do, but why I've ended up doing this work in the first place.
+                <p>I wanted to give you a chance to get to know me a little better. Not just what I do, but why I've ended up doing this work in the first place.
                 </p>
                 <p>
                   I've always had a natural pull toward order. Not the rigid, color-coded-for-everything kind, but the logical flow of things that makes you feel lighter when they're working the way they should. Over time, that instinct kept putting me in environments where complexity was the norm and clarity was the difference between progress and chaos.
@@ -33,8 +30,8 @@ function About() {
             </div>
             <div className="about-intro-image-wrapper">
               <img 
-                src={`${getPublicUrl()}/imgs/about_dinar.jpg`} 
-                alt="Dinar Davis" 
+                src={`${getPublicUrl()}/imgs/about_jordan.png`} 
+                alt="Jordan Byrd" 
                 className="about-intro-image"
                 loading="lazy"
                 decoding="async"

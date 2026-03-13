@@ -130,7 +130,7 @@ function Home() {
               </div>
             </div>
             <div className="feature-card feature-card-img-container">
-              <img className="feature-card-img" src={`${getPublicUrl()}/imgs/how_dinar.jpg`} alt="" loading="lazy" decoding="async" />
+              <img className="feature-card-img" src={`${getPublicUrl()}/imgs/how_jordan.png`} alt="" loading="lazy" decoding="async" />
             </div>
           </div>
         </div>

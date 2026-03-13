@@ -26,7 +26,7 @@ function Header() {
         <div className="header-container">
           <div className="logo-container">
             <Link to="/" className="logo-link">
-              <img src={`${getPublicUrl()}/imgs/main_logo.png`} alt="Dinar Davis" className="logo" decoding="async" fetchPriority="high" />
+              <img src={`${getPublicUrl()}/imgs/main_logo.png`} alt="Jordan Byrd" className="logo" decoding="async" fetchPriority="high" />
                <p className="logo-text">Operations &<br></br>Infrastructure</p>
             </Link>
           </div>
@@ -63,7 +63,7 @@ function Header() {
           </nav>
           <div className="header-right">
             <a
-              href="https://www.linkedin.com/in/dinardavis/"
+              href="https://www.linkedin.com/in/jordanbyrd/"
               target="_blank"
               rel="noopener noreferrer"
               className="linkedin-btn"

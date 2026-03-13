@@ -9,7 +9,7 @@ function Footer() {
         <Link to="/" className="footer-logo-link">
           <img
             src={`${getPublicUrl()}/imgs/main_logo.png`}
-            alt="Dinar Davis"
+            alt="Jordan Byrd"
             className="footer-logo"
             loading="lazy"
             decoding="async"
@@ -37,7 +37,7 @@ function Footer() {
         </div>
       </div>
       <p className="footer-copyright">
-        &copy; {new Date().getFullYear()} Dinar Davis. All rights reserved.
+        &copy; {new Date().getFullYear()} Jordan Byrd. All rights reserved.
       </p>
     </footer>
   );
