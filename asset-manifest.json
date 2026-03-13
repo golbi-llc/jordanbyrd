@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/jordanbyrd/static/css/main.960e4c96.css",
+    "main.js": "/jordanbyrd/static/js/main.12737fc5.js",
+    "index.html": "/jordanbyrd/index.html",
+    "main.960e4c96.css.map": "/jordanbyrd/static/css/main.960e4c96.css.map",
+    "main.12737fc5.js.map": "/jordanbyrd/static/js/main.12737fc5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.960e4c96.css",
+    "static/js/main.12737fc5.js"
+  ]
+}
